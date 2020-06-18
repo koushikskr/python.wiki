@@ -29,6 +29,7 @@ Using the Beautiful Soup got the content of the page
 Got the title of the page with the id associated to the heading in the page.
 
 To find out links, looped through each of the a tag in the page and got href tag stored them in a file.
+![](https://github.com/koushikskr/python/blob/master/py%20icp3/documentation/Screenshot%20(168).png)
 
 
 
