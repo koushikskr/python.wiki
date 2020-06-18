@@ -29,6 +29,8 @@ Using the Beautiful Soup got the content of the page
 Got the title of the page with the id associated to the heading in the page.
 
 To find out links, looped through each of the a tag in the page and got href tag stored them in a file.
+https://github.com/koushikskr/python/blob/master/py%20icp3/documentation/Screenshot%20(168).png
+
 
 
 
@@ -43,4 +45,5 @@ Created a random array with float values and with the size of 20
 Using reshape method created a two dimensional array 4 by 5
 
 Using max function of numpy, replaced the max values of each row of a reshape array with 0.
+https://github.com/koushikskr/python/blob/master/py%20icp3/documentation/Screenshot%20(167).png
 
