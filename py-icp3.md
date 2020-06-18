@@ -45,4 +45,5 @@ Created a random array with float values and with the size of 20
 Using reshape method created a two dimensional array 4 by 5
 
 Using max function of numpy, replaced the max values of each row of a reshape array with 0.
+![](https://github.com/koushikskr/python/blob/master/py%20icp3/documentation/Screenshot%20(167).png)
 
