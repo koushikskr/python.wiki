@@ -41,6 +41,7 @@ Found predictions using X_Test data.
 Found accuracy score from the test data and predicted data.
 
 Got classification report for the test and predicated data.
+![](https://github.com/koushikskr/python/blob/master/py%20icp4/documentation/Screenshot%20(175).png)
 
 
 
