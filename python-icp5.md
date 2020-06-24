@@ -11,6 +11,7 @@ Plotted scatter plot with the columns GarageArea and salePrice.
 Now removed outlier data considering garage area with less than 1000 and greater than 400 and SalePrice less than 500000 and created new dataframe.
 Plotted scatter plot with the newly created data frame after removing outlier data.
 ![](https://github.com/koushikskr/python/blob/master/ICP5/documentation/Q1-gaf1.PNG)
+![](https://github.com/koushikskr/python/blob/master/ICP5/documentation/Q1-gaf2.PNG)
 
 
 
@@ -28,3 +29,4 @@ Created model for linear regression.
 Splitted the data as train and test data.
 Trained the model with the train data.
 Found R2 score and RMSE score.
+
