@@ -1,5 +1,5 @@
 # Introduction:
-This ICP is about usage of Regression Model
+This ICP is about usage of Regression Model and there types.We have also took the example of food and milk yield and compared the relationship between cows food intake and Milk yield.
 
 # Question 1:
 Delete all the outlierdata for the GarageArea field (for the same data set in the use case: House Prices).* for this task you need to plot GaurageArea field and SalePrice in scatter plot, then check which numbers are anomalies.
