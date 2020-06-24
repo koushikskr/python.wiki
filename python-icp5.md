@@ -29,4 +29,5 @@ Created model for linear regression.
 Splitted the data as train and test data.
 Trained the model with the train data.
 Found R2 score and RMSE score.
+![](https://github.com/koushikskr/python/blob/master/ICP5/documentation/Q2-winequal.PNG)
 
