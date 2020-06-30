@@ -28,6 +28,7 @@ found the score.
 ![](https://github.com/koushikskr/python/blob/master/ICP_6/Documentation/Capture4.PNG)
 ![](https://github.com/koushikskr/python/blob/master/ICP_6/Documentation/Capture5.PNG)
 ![](https://github.com/koushikskr/python/blob/master/ICP_6/Documentation/Capture6.PNG)
+![](https://github.com/koushikskr/python/blob/master/ICP_6/Documentation/Capture7.PNG)
 
 
 
