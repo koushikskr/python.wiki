@@ -26,6 +26,7 @@ passed x data to fit into the model.
 found prediction values passing x values.
 found the score.
 ![](https://github.com/koushikskr/python/blob/master/ICP_6/Documentation/Capture4.PNG)
+![](https://github.com/koushikskr/python/blob/master/ICP_6/Documentation/Capture5.PNG)
 
 
 Question 3,4 and bonus questions:
