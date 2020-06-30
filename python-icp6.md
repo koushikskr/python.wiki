@@ -27,6 +27,8 @@ found prediction values passing x values.
 found the score.
 ![](https://github.com/koushikskr/python/blob/master/ICP_6/Documentation/Capture4.PNG)
 ![](https://github.com/koushikskr/python/blob/master/ICP_6/Documentation/Capture5.PNG)
+![](https://github.com/koushikskr/python/blob/master/ICP_6/Documentation/Capture6.PNG)
+
 
 
 Question 3,4 and bonus questions:
