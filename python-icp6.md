@@ -11,6 +11,7 @@ removed the null values using mean() method.
 Now splitted the data into x and y with the required columns.
 Passed input data and plotted the graph using elbow method then concluded the number of clusters.
 ![](https://github.com/koushikskr/python/blob/master/ICP_6/Documentation/Capture.PNG)
+![](https://github.com/koushikskr/python/blob/master/ICP_6/Documentation/Capture2.PNG)
 
 
 
