@@ -38,6 +38,7 @@ Question 3:
 Save the wiki page content into a text file
 
 Created a file called 'input.txt' and written the content of the wiki page got from 2nd question into it.
+![](https://github.com/koushikskr/python/blob/master/python%20icp7/doc/7task2.PNG)
 
 
 
