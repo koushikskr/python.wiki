@@ -54,3 +54,4 @@ Applied Lemmatization on the tokenized content.
 Applied ngrams with count 3 on the tokenized content.
 Applied Name Entity Recognization.
 ![](https://github.com/koushikskr/python/blob/master/python%20icp7/doc/images%20of%20task3/7task1.PNG)
+![](https://github.com/koushikskr/python/blob/master/python%20icp7/doc/images%20of%20task3/7task1.1.PNG)
