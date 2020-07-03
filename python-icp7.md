@@ -1,7 +1,9 @@
-Introduction:
+# Introduction:
+
 This ICP is about usage of Basic NLP techniques like unigram, bigram, trigram, tokenization, pos tagging, lemmatization, normalization, entity extraction, language model
 
-Question 1:
+# Question 1:
+
 a) Use SVM and see accuracy changes
 Procedure:
 Creates train and test data from fetch_20newsgroups dataset by importing sklearn.datasets.
@@ -28,13 +30,13 @@ Found predicated score on the test data
 Calculated score.
 
 
-Question 2:
+# Question 2:
 Extract google wiki page content to a text file using BeautifulSoup
 
 procedure:
 Hit the google wiki url with urllib.request.urlopen() method.
 Modify the source content with html parser using BeautifulSoup library.
-Question 3:
+# Question 3:
 Save the wiki page content into a text file
 
 Created a file called 'input.txt' and written the content of the wiki page got from 2nd question into it.
@@ -42,7 +44,7 @@ Created a file called 'input.txt' and written the content of the wiki page got f
 
 
 
-Question 4:
+# Question 4:
 Apply different word algorithms on the created file input.txt
 
 procedure:
