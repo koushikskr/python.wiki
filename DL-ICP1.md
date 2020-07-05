@@ -22,7 +22,7 @@ Used label encoder to change the char target column value to numeric.
 Now created the Sequential() instance and added hidden layers to it.
 Fit the model with trained data.
 Found out the summary and evaluation
-Loss score is 0.14 and accuracy is 0.95
+Loss score is 0.31 and accuracy is 0.91
 ![](https://github.com/koushikskr/python/blob/master/deeplearning%20icp1/Documentation/task2output2.PNG)
 
 
