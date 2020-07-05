@@ -33,3 +33,4 @@ Procedure:
 Followed the same procedure as question 2.
 Before sending the trained and test data to model created standard scalar object and scaled the data using it.
 Observed the loss score is 0.13 and accuracy is 0.96
+![](https://github.com/koushikskr/python/blob/master/deeplearning%20icp1/Documentation/task3output3.PNG)
